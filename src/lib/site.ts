@@ -128,4 +128,4 @@ export const CONDITION_DESCRIPTIONS: Record<Condition, string> = {
 
 export const RESERVATION_MINUTES = 30;
 
-export const TRENDING_TERMS = ["Carhartt", "Nike", "Jackets", "Hoodies", "Coats", "Vintage"];
+export const TRENDING_TERMS = ["Carhartt", "Nike", "Jackets", "Jumpers", "Coats", "Vintage"];
