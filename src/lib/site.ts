@@ -112,7 +112,7 @@ export const MEASUREMENT_FIELDS: Record<string, string[]> = {
   shoes: ["UK size", "Insole length"],
   accessories: [],
   jackets: ["Pit to pit", "Length", "Sleeve", "Shoulder"],
-  hoodies: ["Pit to pit", "Length", "Sleeve"],
+  jumpers: ["Pit to pit", "Length", "Sleeve"],
   coats: ["Pit to pit", "Length", "Sleeve", "Shoulder"],
 };
 
