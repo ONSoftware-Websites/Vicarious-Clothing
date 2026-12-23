@@ -44,7 +44,7 @@ export const CATEGORY_LABELS: Record<Category, string> = {
   shoes: "Shoes",
   accessories: "Accessories",
   jackets: "Jackets",
-  hoodies: "Hoodies",
+  jumpers: "Jumpers",
   coats: "Coats",
   knitwear: "Knitwear",
   jeans: "Jeans",
@@ -60,7 +60,7 @@ export const SHOP_CATEGORIES: Category[] = [
   "shoes",
   "accessories",
   "jackets",
-  "hoodies",
+  "jumpers",
   "coats",
 ];
 
