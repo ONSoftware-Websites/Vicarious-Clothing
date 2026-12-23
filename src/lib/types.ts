@@ -17,7 +17,7 @@ export const CATEGORIES = [
   "shoes",
   "accessories",
   "jackets",
-  "hoodies",
+  "jumpers",
   "coats",
   // legacy (kept for existing products)
   "knitwear",
