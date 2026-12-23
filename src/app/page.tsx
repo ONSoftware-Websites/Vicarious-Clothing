@@ -17,7 +17,7 @@ const CATEGORY_IMAGE_PATHS: Record<string, string> = {
   shoes: "/optimized-images/categories/Shoes.jpg",
   accessories: "/optimized-images/categories/Accessories.jpg",
   jackets: "/optimized-images/categories/Jackets.jpg",
-  hoodies: "/optimized-images/categories/Hoodies.jpg",
+  jumpers: "/optimized-images/categories/Hoodies.jpg",
   coats: "/optimized-images/categories/Coats.jpg",
 };
 
